@@ -1,0 +1,161 @@
+/* Ensure these variables exist or replace them with hex codes */
+:root {
+    --white: #ffffff;
+    --primary: #1B5E20; 
+    --secondary: #d32f2f;
+    --dark: #333333;
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.2);
+    --accent-red: #d32f2f;
+    --tagline-gray: #666666;
+    --font-main: 'Poppins', sans-serif;
+}
+
+.header {
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 5px 0;
+    height:16%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a { text-decoration: none; color: inherit; }
+.brand { color: var(--secondary); font-weight: bold; }
+.logo h1 { font-size: 1.4rem; margin: 0; color: var(--primary); }
+.tagline { font-size: 0.75rem; color: #666; margin: 0; }
+
+/* Desktop Menu */
+.nav-menu {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+}
+
+.nav-menu li a {
+    color: var(--dark);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 8px 15px;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+.nav-menu li a:hover {
+    background-color: #f0f4f0;
+    color: var(--primary);
+}
+
+.nav-menu li a.active {
+    background-color: #f0f4f0;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.mobile-toggle {
+    display: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: var(--primary);
+    z-index: 1001; /* Keep icon above the drawer */
+}
+@media screen and (max-width: 1024px) {
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .logo-section h1 {
+        font-size: 1.2rem; /* Shrink logo slightly */
+    }
+
+    .nav-menu {
+        gap: 10px; /* Bring menu items closer */
+    }
+
+    .nav-link {
+        font-size: 0.75rem; /* Smaller text for tablet */
+    }
+    
+    .nav-link i {
+        font-size: 1rem;
+    }
+}
+
+/* ===== RESPONSIVE SIDEBAR ===== */
+@media (max-width: 768px) {
+    .mobile-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%; /* Hidden on the right */
+        flex-direction: column;
+        background-color: var(--white);
+        width: 280px; /* Sidebar width */
+        height: 100vh;
+        padding-top: 80px; /* Space for the header */
+        transition: 0.4s ease-in-out; 
+        box-shadow: var(--shadow-lg);
+        text-align: left;
+    }
+
+    /* THE TOGGLE LINE: Slides the sidebar in */
+    .nav-menu.show {
+        right: 0; 
+    }
+
+    .nav-menu li {
+        width: 100%;
+        margin: 0;
+    }
+
+    .nav-menu li a {
+        display: block;
+        padding: 20px 30px;
+        border-bottom: 1px solid #eee;
+        border-radius: 0;
+    }
+}
+  /* Color for 'Travel Agency' (The H1 default) */
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    color: #d32f2f; /* Professional Red */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top:10px;
+}
+
+
+.brand {
+    color: #2d5a27; /* Professional Dark Green */
+    font-weight: 700;
+}
+
+.tagline {
+    font-size: 0.85rem;
+    color: var(--tagline-gray);
+    margin-top: -2px; /* Pulls tagline closer to the title */
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}

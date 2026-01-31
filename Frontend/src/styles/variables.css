@@ -1,0 +1,20 @@
+:root {
+    /* Ethiopian Color Palette */
+    --primary: #1B5E20;
+    --secondary: #FBC02D;
+    --accent: #D32F2F;
+    --dark: #2C3E50;
+    --light: #f8f9fa;
+    --white: #ffffff;
+    --gray: #666666;
+    
+    /* Shadows */
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.2);
+    
+    /* Transitions */
+    --transition: all 0.3s ease;
+    
+    /* Typography */
+    --font-main: 'Poppins', sans-serif;
+}

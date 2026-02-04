@@ -1,0 +1,45 @@
+/* index.css - GLOBAL STYLES */
+
+/* Your Variables */
+:root {
+    --primary: #1B5E20;
+    --secondary: #FBC02D;
+    --accent: #D32F2F;
+    --dark: #2C3E50;
+    --light: #F5F5F5;
+    --white: #FFFFFF;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+/* Common Layout Classes from your HTML */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section { padding: 80px 0; }
+
+.btn-primary {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+/* ... add other shared buttons here ... */

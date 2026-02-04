@@ -1,0 +1,84 @@
+.ticket-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1001;
+}
+
+.ticket-content {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: 1px solid #ddd;
+}
+
+.ticket-header {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.ticket-header h2 {
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.ticket-body {
+    padding: 15px;
+}
+
+.ticket-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.ticket-row.total {
+    border-top: 2px solid var(--primary);
+    border-bottom: none;
+    font-size: 1.1rem;
+    margin-top: 10px;
+    padding-top: 15px;
+}
+
+.ticket-footer {
+    background: #f9f9f9;
+    padding: 15px;
+    text-align: center;
+}
+
+.ticket-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.ticket-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.ticket-buttons button:first-child {
+    background: var(--primary);
+    color: white;
+}
+
+.ticket-buttons button:last-child {
+    background: #ddd;
+    color: #666;
+}

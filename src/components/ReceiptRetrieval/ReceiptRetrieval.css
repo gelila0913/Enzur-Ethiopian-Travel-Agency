@@ -1,0 +1,51 @@
+.receipt-container {
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.receipt-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #1e2735;
+}
+
+.receipt-form {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+}
+
+.receipt-input-group {
+    flex: 1;
+}
+
+.receipt-label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.receipt-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #696868;
+    border-radius: 5px;
+}
+
+.receipt-button {
+    padding: 10px 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.receipt-error {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
